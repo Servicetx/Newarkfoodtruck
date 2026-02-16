@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Food Truck | Mobile Eats</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root { --gold:#D4AF37; --dark-bg:#0A0A0A; }
+body { font-family:'Inter',sans-serif; background:var(--dark-bg); color:#fff; scroll-behavior:smooth; }
+h1,h2,h3,.nav-link { font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:.05em; }
+.text-gold{color:var(--gold);} .bg-gold{background:var(--gold);}
+.hero-gradient{background: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)), url('otherpic.png'); background-size:cover; background-position:center;}
+.service-card{border-bottom:1px solid rgba(212,175,55,.2);transition:.3s;}
+.service-card:hover{border-bottom:1px solid var(--gold);}
+.gallery-img{transition:.5s; aspect-ratio:1/1; object-fit:cover;}
+.gallery-img:hover{transform:scale(1.03);}
+</style>
+</head>
+
+<body class="antialiased">
+
+<nav class="fixed w-full z-50 bg-black/95 border-b border-white/10 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-20">
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-gold leading-none">MOBILE EATS</span>
+<span class="text-xs tracking-[0.3em] text-white/70">FOOD TRUCK</span>
+</div>
+<div class="hidden md:flex space-x-8">
+<a href="#about" class="nav-link hover:text-gold">About</a>
+<a href="#gallery" class="nav-link hover:text-gold">Gallery</a>
+<a href="#menu" class="nav-link hover:text-gold">Menu</a>
+<a href="#contact" class="nav-link hover:text-gold">Contact</a>
+</div>
+<a href="https://wa.me/5109359221" class="bg-gold text-black px-5 py-2 font-bold rounded-sm hover:bg-white">ORDER NOW</a>
+</div>
+</nav>
+
+<section class="hero-gradient min-h-screen flex items-center justify-center text-center px-4">
+<div class="max-w-4xl">
+<h1 class="text-5xl md:text-7xl font-bold mb-6 leading-none">Mobile Eats<br><span class="text-gold italic font-serif lowercase">Fresh & Fast</span></h1>
+<p class="text-lg md:text-xl text-gray-300 mb-10 max-w-xl mx-auto">Delicious meals on wheels! Order now via WhatsApp and get fresh food delivered to your location.</p>
+<a href="https://wa.me/5109359221" class="bg-gold text-black text-lg px-10 py-4 font-bold rounded-sm hover:bg-white">ORDER ON WHATSAPP</a>
+</div>
+</section>
+
+<section id="gallery" class="py-24 bg-black">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-bold mb-10 text-gold">Our Trucks & Services</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<img src="picrfoodtruck.png" class="gallery-img w-full rounded-lg">
+<img src="sellparts.png" class="gallery-img w-full rounded-lg">
+<img src="repair3.png" class="gallery-img w-full rounded-lg">
+<img src="repair.png" class="gallery-img w-full rounded-lg">
+<img src="repair2.png" class="gallery-img w-full rounded-lg">
+<img src="otherpic2.png" class="gallery-img w-full rounded-lg">
+</div>
+</div>
+</section>
+
+<section id="about" class="py-24 bg-zinc-900">
+<div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
+<img src="picrfoodtruck.png" class="rounded-lg shadow-2xl">
+<div class="space-y-6">
+<h3 class="text-5xl font-bold">About Mobile Eats</h3>
+<p class="text-gray-400 text-lg italic">We bring freshly prepared meals right to your neighborhood. Our fully equipped food truck is designed for speed, quality, and convenience.</p>
+<div class="grid grid-cols-2 gap-8 pt-6">
+<div>
+<h4 class="font-bold text-xl">Fast Service</h4>
+<p class="text-gray-500 text-sm">Order via WhatsApp and get your meal quickly.</p>
+</div>
+<div>
+<h4 class="font-bold text-xl">Top Quality</h4>
+<p class="text-gray-500 text-sm">Fresh ingredients, delicious taste, and clean prep.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="menu" class="py-24 bg-black">
+<div class="max-w-3xl mx-auto px-4 text-center mb-16">
+<h3 class="text-4xl font-bold text-gold">Sample Menu</h3>
+<p class="text-gray-400 mb-6">Prices are just examples; we can customize based on your real menu.</p>
+</div>
+<div class="max-w-3xl mx-auto px-4 space-y-2">
+<div class="service-card py-6 flex justify-between"><span class="text-2xl font-bold">Classic Burger</span><span class="text-2xl font-bold text-gold">$10</span></div>
+<div class="service-card py-6 flex justify-between"><span class="text-2xl font-bold">Cheese Burger</span><span class="text-2xl font-bold text-gold">$12</span></div>
+<div class="service-card py-6 flex justify-between"><span class="text-2xl font-bold">Hot Dog</span><span class="text-2xl font-bold text-gold">$8</span></div>
+<div class="service-card py-6 flex justify-between"><span class="text-2xl font-bold">Fries & Sides</span><span class="text-2xl font-bold text-gold">$5</span></div>
+<div class="service-card py-6 flex justify-between"><span class="text-2xl font-bold">Beverages</span><span class="text-2xl font-bold text-gold">$3</span></div>
+</div>
+</section>
+
+<section id="contact" class="py-24 bg-zinc-900">
+<div class="max-w-7xl mx-auto px-4">
+<div class="bg-black rounded-2xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+<div class="p-12 md:w-1/2 space-y-6">
+<h3 class="text-4xl font-bold">Contact & Order</h3>
+<p class="text-gray-400">Message us on WhatsApp to place your order or ask questions about our menu.</p>
+<p><b>WhatsApp:</b> <a href="https://wa.me/5109359221" class="text-gold">+1 510-935-9221</a></p>
+<p><b>Hours:</b> Mon-Sun: 10:00 AM – 9:00 PM</p>
+</div>
+<div class="md:w-1/2 min-h-[400px]">
+<img src="otherpic.png" class="w-full h-full object-cover">
+</div>
+</div>
+</div>
+</section>
+
+<footer class="py-12 text-center border-t border-white/5">
+<p class="text-gold font-bold tracking-widest mb-2">MOBILE EATS</p>
+<p class="text-gray-600 text-xs uppercase tracking-[0.2em]">© 2026 • California • Fresh Food on Wheels</p>
+</footer>
+
+</body>
+</html>
